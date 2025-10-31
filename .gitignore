@@ -9,4 +9,4 @@ wheels/
 # Virtual environments
 .venv
 uv.lock
-chroma_db/chroma.sqlite3
+chroma_db/

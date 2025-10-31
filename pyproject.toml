@@ -8,4 +8,5 @@ dependencies = ["chromadb",
                 "sentence-transformers",
                 "openai",
                 "ipykernel",
-                "python-dotenv"]
+                "python-dotenv",
+                "ipywidgets",]
